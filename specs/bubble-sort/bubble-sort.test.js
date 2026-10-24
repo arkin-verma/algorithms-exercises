@@ -12,11 +12,34 @@
 
 function bubbleSort(nums) {
   // code goes here
+  let swapOccurred = true;
+  let lastIndex = nums.length - 1;
+
+  while (swapOccurred) {
+
+    swapOccurred = false;
+    for (let i = 0; i < (lastIndex); i++) {
+      if (nums[i] > nums[i + 1]) {
+
+        let temp = nums[i + 1];
+        nums[i + 1] = nums[i];
+        nums[i] = temp;
+
+        swapOccurred = true;
+
+      }
+    }
+
+    lastIndex--;
+
+  }
+
+  return nums;
 }
 
 // unit tests
 // do not modify the below code
-test.skip("bubble sort", function () {
+test("bubble sort", function () {
   const nums = [10, 5, 3, 8, 2, 6, 4, 7, 9, 1];
   const sortedNums = bubbleSort(nums);
   expect(sortedNums).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
