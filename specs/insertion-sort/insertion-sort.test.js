@@ -13,8 +13,16 @@
   And you put xdescribe instead of describe if you want to suspend running the unit tests.  
 */
 
+// Time: O(n^2)
+// Space: O(1)
+// Destructive since we're working on the array itself
+// Stable - as long as you program it so they stay in order during insertions
 function insertionSort(nums) {
   // code goes here
+  for (let i = 0; i < nums.length; i++) {
+    for (let j = )
+  }
+
 }
 
 // unit tests

@@ -10,6 +10,13 @@
   index's. Continue looping through until all values are in ascending order
 */
 
+// Time: O(n^2)
+// Space: O(1)
+// Stable - guarantees that equal items will come back in the relative order they were in
+// Destructive - overwrites the existing array
+// What does stable mean? 
+//    The sort must guarantee that if two things are equal,
+//    they stay in the same order.
 function bubbleSort(nums) {
   // code goes here
   let swapOccurred = true;
@@ -21,7 +28,7 @@ function bubbleSort(nums) {
     for (let i = 0; i < (lastIndex); i++) {
       if (nums[i] > nums[i + 1]) {
 
-        let temp = nums[i + 1];
+        const temp = nums[i + 1];
         nums[i + 1] = nums[i];
         nums[i] = temp;
 
@@ -31,7 +38,6 @@ function bubbleSort(nums) {
     }
 
     lastIndex--;
-
   }
 
   return nums;
